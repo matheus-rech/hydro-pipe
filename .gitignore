@@ -1,6 +1,35 @@
+# Python
 .venv/
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
 .DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Deploy (submodule)
+deploy/
+
+# Results (generated files)
 results/overlays/*.jpg
 results/debug_*.jpg
+results/*.png
+
+# Logs
+*.log
+firebase-debug.log
+
+# Environment
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.bak
+~*
