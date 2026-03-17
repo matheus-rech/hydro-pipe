@@ -1,0 +1,226 @@
+[debug] [2026-03-16T11:32:44.906Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T11:32:44.907Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T11:32:44.907Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T11:32:44.908Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T11:32:44.908Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T11:32:44.908Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T11:32:44.908Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T11:32:44.909Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T11:32:44.909Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T11:32:44.910Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T11:32:44.910Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T11:32:44.910Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T11:32:44.910Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T11:32:44.911Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T11:32:44.911Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T11:32:44.911Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T11:32:44.911Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T11:32:44.911Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T11:32:44.911Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T11:32:44.911Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T11:32:44.911Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T11:32:45.132Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-03-16T11:32:45.132Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-03-16T11:32:45.134Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-03-16T12:04:14.550Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T12:04:14.552Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T12:04:14.552Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T12:04:14.552Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T12:04:14.552Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:04:14.552Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:04:14.552Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T12:04:14.553Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T12:04:14.553Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T12:04:14.554Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:04:14.554Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:04:14.554Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T12:04:14.554Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T12:04:14.554Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T12:04:14.554Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T12:04:14.554Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T12:04:14.554Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:04:14.554Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:04:14.554Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T12:04:14.554Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T12:04:14.555Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T12:04:14.772Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-03-16T12:04:14.772Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-03-16T12:04:14.773Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-03-16T12:04:14.773Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-03-16T12:04:14.775Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-03-16T12:07:01.934Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T12:07:01.935Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T12:07:01.936Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T12:07:01.936Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T12:07:01.936Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:07:01.936Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:07:01.936Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T12:07:01.937Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T12:07:01.937Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T12:07:01.938Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:07:01.938Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:07:01.938Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T12:07:01.938Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T12:07:01.938Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T12:07:01.938Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T12:07:01.938Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T12:07:01.938Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:07:01.938Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:07:01.938Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T12:07:01.938Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T12:07:01.938Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T12:07:02.157Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-03-16T12:07:02.158Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-03-16T12:07:02.159Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-03-16T12:07:02.159Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-03-16T12:07:02.161Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-03-16T12:10:43.717Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T12:10:43.718Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T12:10:43.718Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T12:10:43.718Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T12:10:43.719Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:10:43.719Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:10:43.719Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T12:10:43.720Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T12:10:43.720Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T12:10:43.721Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:10:43.721Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:10:43.721Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T12:10:43.721Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T12:10:43.721Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T12:10:43.722Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T12:10:43.722Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T12:10:43.722Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:10:43.722Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T12:10:43.722Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T12:10:43.722Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T12:10:43.722Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T12:10:43.941Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-03-16T12:10:43.941Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-03-16T12:10:43.947Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-03-16T12:10:43.947Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-03-16T12:10:43.949Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-03-16T17:13:21.029Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T17:13:21.033Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T17:13:21.033Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T17:13:21.033Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T17:13:21.034Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:13:21.035Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:13:21.035Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T17:13:21.036Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T17:13:21.037Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T17:13:21.039Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:13:21.040Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:13:21.040Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T17:13:21.041Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T17:13:21.041Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T17:13:21.042Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T17:13:21.043Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T17:13:21.043Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:13:21.043Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:13:21.043Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T17:13:21.043Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T17:13:21.043Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T17:13:21.294Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-03-16T17:13:21.294Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-03-16T17:13:21.295Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-03-16T17:13:21.295Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[error] Authentication Error: Your credentials are no longer valid. Please run firebase login --reauth
+
+For CI servers and headless environments, generate a new token with firebase login:ci
+[debug] [2026-03-16T17:13:21.296Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-03-16T17:22:43.899Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T17:22:43.900Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T17:22:43.900Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T17:22:43.900Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T17:22:43.901Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:22:43.901Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:22:43.901Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T17:22:43.902Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T17:22:43.902Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T17:22:43.903Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:22:43.903Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:22:43.903Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T17:22:43.903Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T17:22:43.903Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T17:22:43.903Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T17:22:43.903Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T17:22:43.903Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:22:43.903Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:22:43.903Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T17:22:43.903Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T17:22:43.903Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T17:22:44.136Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-03-16T17:34:10.008Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T17:34:10.013Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T17:34:10.013Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T17:34:10.014Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T17:34:10.015Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:34:10.015Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:34:10.016Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T17:34:10.020Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T17:34:10.021Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T17:34:10.024Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:34:10.024Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:34:10.024Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T17:34:10.025Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T17:34:10.025Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T17:34:10.027Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-16T17:34:10.028Z] > authorizing via signed-in user (admin@matheusrech.com)
+[debug] [2026-03-16T17:34:10.028Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:34:10.028Z] Checked if tokens are valid: false, expires at: 1764488203280
+[debug] [2026-03-16T17:34:10.028Z] > refreshing access token with scopes: []
+[debug] [2026-03-16T17:34:10.028Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-16T17:34:10.028Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-16T17:34:10.264Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400

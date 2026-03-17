@@ -1,0 +1,31 @@
+{
+  "nph_cases": {
+    "case-13": 0.6933,
+    "case-1": 0.5357,
+    "normal-pressure-hydrocephalus": 0.6778,
+    "normal-pressure-hydrocephalus-12": 0.6914,
+    "normal-pressure-hydrocephalus-2": 0.6708,
+    "normal-pressure-hydrocephalus-23": 0.6918,
+    "normal-pressure-hydrocephalus-36": 0.6892,
+    "normal-pressure-hydrocephalus-8": 0.6446,
+    "normal-pressure-hydrocephalus-9": 0.6932
+  },
+  "n_nph_cases": 9,
+  "n_controls": 14,
+  "nph_ei_max_mean": 0.665,
+  "nph_ei_max_std": 0.048,
+  "ctrl_ei_mean": 0.31,
+  "ctrl_ei_std": 0.155,
+  "sensitivity": 1.0,
+  "specificity": 0.5,
+  "ppv": 0.562,
+  "npv": 1.0,
+  "accuracy": 0.696,
+  "nph_callosal_angles": {
+    "min": 26.5,
+    "mean": 112.5,
+    "n_below_90": 6,
+    "n_total": 33
+  },
+  "processing_speed_ms": 7.5
+}

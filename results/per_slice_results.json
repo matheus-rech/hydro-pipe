@@ -1,0 +1,2850 @@
+[
+  {
+    "file": "slice_001.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_001.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.3236,
+    "ventricular_area_px": 60503,
+    "brain_area_px": 186962,
+    "evans_index": 0.7827,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 407,
+    "cranial_width_px": 520,
+    "temporal_horn_max_px": 174,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 27.6
+  },
+  {
+    "file": "slice_002.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_002.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.397,
+    "ventricular_area_px": 71950,
+    "brain_area_px": 181253,
+    "evans_index": 0.856,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 416,
+    "cranial_width_px": 486,
+    "temporal_horn_max_px": 181,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 10.0
+  },
+  {
+    "file": "slice_003.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_003.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.3355,
+    "ventricular_area_px": 60997,
+    "brain_area_px": 181811,
+    "evans_index": 0.8241,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 445,
+    "cranial_width_px": 540,
+    "temporal_horn_max_px": 185,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.8
+  },
+  {
+    "file": "slice_004.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_004.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2886,
+    "ventricular_area_px": 57670,
+    "brain_area_px": 199832,
+    "evans_index": 0.8324,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 452,
+    "cranial_width_px": 543,
+    "temporal_horn_max_px": 148,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.9
+  },
+  {
+    "file": "slice_005.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_005.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.3235,
+    "ventricular_area_px": 61713,
+    "brain_area_px": 190745,
+    "evans_index": 0.8044,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 436,
+    "cranial_width_px": 542,
+    "temporal_horn_max_px": 178,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 10.7
+  },
+  {
+    "file": "slice_006.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_006.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.3247,
+    "ventricular_area_px": 65734,
+    "brain_area_px": 202421,
+    "evans_index": 0.8094,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 446,
+    "cranial_width_px": 551,
+    "temporal_horn_max_px": 173,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 9.4
+  },
+  {
+    "file": "slice_007.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_007.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2986,
+    "ventricular_area_px": 60638,
+    "brain_area_px": 203069,
+    "evans_index": 0.8605,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 475,
+    "cranial_width_px": 552,
+    "temporal_horn_max_px": 176,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 9.0
+  },
+  {
+    "file": "slice_008.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_008.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.3505,
+    "ventricular_area_px": 81760,
+    "brain_area_px": 233270,
+    "evans_index": 0.8835,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 478,
+    "cranial_width_px": 541,
+    "temporal_horn_max_px": 183,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.8
+  },
+  {
+    "file": "slice_009.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_009.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.3295,
+    "ventricular_area_px": 78417,
+    "brain_area_px": 237984,
+    "evans_index": 0.8814,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 483,
+    "cranial_width_px": 548,
+    "temporal_horn_max_px": 181,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 11.3
+  },
+  {
+    "file": "slice_010.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_010.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2903,
+    "ventricular_area_px": 68417,
+    "brain_area_px": 235695,
+    "evans_index": 0.9248,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 492,
+    "cranial_width_px": 532,
+    "temporal_horn_max_px": 188,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 9.1
+  },
+  {
+    "file": "slice_011.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_011.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2909,
+    "ventricular_area_px": 66084,
+    "brain_area_px": 227181,
+    "evans_index": 0.9665,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 491,
+    "cranial_width_px": 508,
+    "temporal_horn_max_px": 172,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 10.0
+  },
+  {
+    "file": "slice_012.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_012.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2743,
+    "ventricular_area_px": 55554,
+    "brain_area_px": 202510,
+    "evans_index": 0.9646,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 490,
+    "cranial_width_px": 508,
+    "temporal_horn_max_px": 172,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 9.2
+  },
+  {
+    "file": "slice_013.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_013.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2676,
+    "ventricular_area_px": 49393,
+    "brain_area_px": 184554,
+    "evans_index": 0.9645,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 489,
+    "cranial_width_px": 507,
+    "temporal_horn_max_px": 120,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.5
+  },
+  {
+    "file": "slice_014.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_014.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2436,
+    "ventricular_area_px": 41272,
+    "brain_area_px": 169398,
+    "evans_index": 0.9643,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 486,
+    "cranial_width_px": 504,
+    "temporal_horn_max_px": 124,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.5
+  },
+  {
+    "file": "slice_015.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_015.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2471,
+    "ventricular_area_px": 41841,
+    "brain_area_px": 169318,
+    "evans_index": 0.9661,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 485,
+    "cranial_width_px": 502,
+    "temporal_horn_max_px": 145,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 7.9
+  },
+  {
+    "file": "slice_016.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_016.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2499,
+    "ventricular_area_px": 42620,
+    "brain_area_px": 170527,
+    "evans_index": 0.9679,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 483,
+    "cranial_width_px": 499,
+    "temporal_horn_max_px": 113,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 10.1
+  },
+  {
+    "file": "slice_017.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_017.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2191,
+    "ventricular_area_px": 38938,
+    "brain_area_px": 177740,
+    "evans_index": 0.9615,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 475,
+    "cranial_width_px": 494,
+    "temporal_horn_max_px": 133,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 9.0
+  },
+  {
+    "file": "slice_018.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_018.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2127,
+    "ventricular_area_px": 40469,
+    "brain_area_px": 190271,
+    "evans_index": 0.9508,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 464,
+    "cranial_width_px": 488,
+    "temporal_horn_max_px": 162,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.5
+  },
+  {
+    "file": "slice_019.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_019.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2075,
+    "ventricular_area_px": 42144,
+    "brain_area_px": 203063,
+    "evans_index": 0.9323,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 441,
+    "cranial_width_px": 473,
+    "temporal_horn_max_px": 130,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.5
+  },
+  {
+    "file": "slice_020.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_020.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.1771,
+    "ventricular_area_px": 32183,
+    "brain_area_px": 181710,
+    "evans_index": 0.8204,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 370,
+    "cranial_width_px": 451,
+    "temporal_horn_max_px": 125,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.2
+  },
+  {
+    "file": "slice_021.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_021.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.1847,
+    "ventricular_area_px": 29652,
+    "brain_area_px": 160548,
+    "evans_index": 0.8427,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 359,
+    "cranial_width_px": 426,
+    "temporal_horn_max_px": 110,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.0
+  },
+  {
+    "file": "slice_022.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/01_Axial_FLAIR/slice_022.jpg",
+    "modality": "FLAIR",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2004,
+    "ventricular_area_px": 27316,
+    "brain_area_px": 136298,
+    "evans_index": 0.7596,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 297,
+    "cranial_width_px": 391,
+    "temporal_horn_max_px": 79,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 7.8
+  },
+  {
+    "file": "slice_001.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_001.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.156,
+    "ventricular_area_px": 31464,
+    "brain_area_px": 201637,
+    "evans_index": 0.6989,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 369,
+    "cranial_width_px": 528,
+    "temporal_horn_max_px": 156,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.1
+  },
+  {
+    "file": "slice_002.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_002.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.3029,
+    "ventricular_area_px": 57984,
+    "brain_area_px": 191428,
+    "evans_index": 0.7862,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 423,
+    "cranial_width_px": 538,
+    "temporal_horn_max_px": 177,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.7
+  },
+  {
+    "file": "slice_003.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_003.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2322,
+    "ventricular_area_px": 48502,
+    "brain_area_px": 208864,
+    "evans_index": 0.8186,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 388,
+    "cranial_width_px": 474,
+    "temporal_horn_max_px": 133,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.9
+  },
+  {
+    "file": "slice_004.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_004.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2815,
+    "ventricular_area_px": 54071,
+    "brain_area_px": 192076,
+    "evans_index": 0.7919,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 430,
+    "cranial_width_px": 543,
+    "temporal_horn_max_px": 165,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.5
+  },
+  {
+    "file": "slice_005.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_005.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2626,
+    "ventricular_area_px": 51293,
+    "brain_area_px": 195344,
+    "evans_index": 0.7234,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 395,
+    "cranial_width_px": 546,
+    "temporal_horn_max_px": 169,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.2
+  },
+  {
+    "file": "slice_006.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_006.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.302,
+    "ventricular_area_px": 65819,
+    "brain_area_px": 217926,
+    "evans_index": 0.8149,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 449,
+    "cranial_width_px": 551,
+    "temporal_horn_max_px": 158,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.7
+  },
+  {
+    "file": "slice_007.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_007.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2743,
+    "ventricular_area_px": 65306,
+    "brain_area_px": 238073,
+    "evans_index": 0.8233,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 452,
+    "cranial_width_px": 549,
+    "temporal_horn_max_px": 168,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 9.6
+  },
+  {
+    "file": "slice_008.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_008.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.3244,
+    "ventricular_area_px": 78281,
+    "brain_area_px": 241291,
+    "evans_index": 0.8743,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 480,
+    "cranial_width_px": 549,
+    "temporal_horn_max_px": 181,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.9
+  },
+  {
+    "file": "slice_009.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_009.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2618,
+    "ventricular_area_px": 66396,
+    "brain_area_px": 253586,
+    "evans_index": 0.8526,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 480,
+    "cranial_width_px": 563,
+    "temporal_horn_max_px": 184,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.2
+  },
+  {
+    "file": "slice_010.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_010.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.304,
+    "ventricular_area_px": 78307,
+    "brain_area_px": 257596,
+    "evans_index": 0.9569,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 488,
+    "cranial_width_px": 510,
+    "temporal_horn_max_px": 170,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.0
+  },
+  {
+    "file": "slice_011.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_011.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.3116,
+    "ventricular_area_px": 82039,
+    "brain_area_px": 263324,
+    "evans_index": 0.9551,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 489,
+    "cranial_width_px": 512,
+    "temporal_horn_max_px": 170,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.8
+  },
+  {
+    "file": "slice_012.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_012.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.4013,
+    "ventricular_area_px": 103796,
+    "brain_area_px": 258647,
+    "evans_index": 0.9453,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 484,
+    "cranial_width_px": 512,
+    "temporal_horn_max_px": 170,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 9.4
+  },
+  {
+    "file": "slice_013.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_013.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.403,
+    "ventricular_area_px": 103736,
+    "brain_area_px": 257411,
+    "evans_index": 0.9509,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 484,
+    "cranial_width_px": 509,
+    "temporal_horn_max_px": 170,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 9.2
+  },
+  {
+    "file": "slice_014.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_014.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.4441,
+    "ventricular_area_px": 111824,
+    "brain_area_px": 251781,
+    "evans_index": 0.9625,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 487,
+    "cranial_width_px": 506,
+    "temporal_horn_max_px": 168,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.2
+  },
+  {
+    "file": "slice_015.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_015.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.4064,
+    "ventricular_area_px": 100435,
+    "brain_area_px": 247159,
+    "evans_index": 0.9681,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 486,
+    "cranial_width_px": 502,
+    "temporal_horn_max_px": 166,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.8
+  },
+  {
+    "file": "slice_016.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_016.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.3876,
+    "ventricular_area_px": 92428,
+    "brain_area_px": 238437,
+    "evans_index": 0.962,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 481,
+    "cranial_width_px": 500,
+    "temporal_horn_max_px": 164,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.4
+  },
+  {
+    "file": "slice_017.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_017.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2742,
+    "ventricular_area_px": 62218,
+    "brain_area_px": 226944,
+    "evans_index": 0.9515,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 471,
+    "cranial_width_px": 495,
+    "temporal_horn_max_px": 161,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.0
+  },
+  {
+    "file": "slice_018.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_018.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2292,
+    "ventricular_area_px": 48575,
+    "brain_area_px": 211891,
+    "evans_index": 0.9358,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 452,
+    "cranial_width_px": 483,
+    "temporal_horn_max_px": 153,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.0
+  },
+  {
+    "file": "slice_019.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_019.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.116,
+    "ventricular_area_px": 22631,
+    "brain_area_px": 195077,
+    "evans_index": 0.8116,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 379,
+    "cranial_width_px": 467,
+    "temporal_horn_max_px": 123,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.2
+  },
+  {
+    "file": "slice_020.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_020.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1531,
+    "ventricular_area_px": 26559,
+    "brain_area_px": 173474,
+    "evans_index": 0.767,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 339,
+    "cranial_width_px": 442,
+    "temporal_horn_max_px": 103,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.0
+  },
+  {
+    "file": "slice_021.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_021.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.109,
+    "ventricular_area_px": 16193,
+    "brain_area_px": 148573,
+    "evans_index": 0.6845,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 282,
+    "cranial_width_px": 412,
+    "temporal_horn_max_px": 70,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.4
+  },
+  {
+    "file": "slice_022.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/02_Axial_T1/slice_022.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1117,
+    "ventricular_area_px": 13464,
+    "brain_area_px": 120554,
+    "evans_index": 0.6469,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 240,
+    "cranial_width_px": 371,
+    "temporal_horn_max_px": 28,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 7.7
+  },
+  {
+    "file": "slice_001.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_001.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1306,
+    "ventricular_area_px": 14346,
+    "brain_area_px": 109818,
+    "callosal_angle_deg": "128.2",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.6
+  },
+  {
+    "file": "slice_002.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_002.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0392,
+    "ventricular_area_px": 4850,
+    "brain_area_px": 123610,
+    "callosal_angle_deg": "145.6",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.1
+  },
+  {
+    "file": "slice_003.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_003.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0205,
+    "ventricular_area_px": 2705,
+    "brain_area_px": 132147,
+    "callosal_angle_deg": "21.8",
+    "callosal_quality": "good",
+    "processing_time_ms": 7.8
+  },
+  {
+    "file": "slice_004.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_004.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0117,
+    "ventricular_area_px": 1700,
+    "brain_area_px": 145848,
+    "callosal_angle_deg": "9.5",
+    "callosal_quality": "suspect_measurement",
+    "processing_time_ms": 8.2
+  },
+  {
+    "file": "slice_005.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_005.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0548,
+    "ventricular_area_px": 8299,
+    "brain_area_px": 151483,
+    "callosal_angle_deg": "111.9",
+    "callosal_quality": "good",
+    "processing_time_ms": 10.6
+  },
+  {
+    "file": "slice_006.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_006.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1455,
+    "ventricular_area_px": 23705,
+    "brain_area_px": 162976,
+    "callosal_angle_deg": "70.5",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.0
+  },
+  {
+    "file": "slice_007.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_007.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1933,
+    "ventricular_area_px": 32613,
+    "brain_area_px": 168743,
+    "callosal_angle_deg": "106.4",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.7
+  },
+  {
+    "file": "slice_008.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_008.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1965,
+    "ventricular_area_px": 36476,
+    "brain_area_px": 185590,
+    "callosal_angle_deg": "122.3",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.6
+  },
+  {
+    "file": "slice_009.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_009.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1881,
+    "ventricular_area_px": 37970,
+    "brain_area_px": 201838,
+    "callosal_angle_deg": "94.7",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.6
+  },
+  {
+    "file": "slice_010.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_010.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1582,
+    "ventricular_area_px": 33509,
+    "brain_area_px": 211847,
+    "callosal_angle_deg": "89.6",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.4
+  },
+  {
+    "file": "slice_011.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_011.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1416,
+    "ventricular_area_px": 32126,
+    "brain_area_px": 226879,
+    "callosal_angle_deg": "105.6",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.8
+  },
+  {
+    "file": "slice_012.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_012.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1436,
+    "ventricular_area_px": 32555,
+    "brain_area_px": 226738,
+    "callosal_angle_deg": "106.9",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.1
+  },
+  {
+    "file": "slice_013.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_013.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1581,
+    "ventricular_area_px": 34368,
+    "brain_area_px": 217405,
+    "callosal_angle_deg": "91.9",
+    "callosal_quality": "good",
+    "processing_time_ms": 10.4
+  },
+  {
+    "file": "slice_014.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_014.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2068,
+    "ventricular_area_px": 42409,
+    "brain_area_px": 205040,
+    "callosal_angle_deg": "85.5",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.0
+  },
+  {
+    "file": "slice_015.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_015.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2284,
+    "ventricular_area_px": 46073,
+    "brain_area_px": 201735,
+    "callosal_angle_deg": "161.3",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.0
+  },
+  {
+    "file": "slice_016.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_016.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2213,
+    "ventricular_area_px": 46444,
+    "brain_area_px": 209915,
+    "callosal_angle_deg": "123.3",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.9
+  },
+  {
+    "file": "slice_017.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_017.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1844,
+    "ventricular_area_px": 43034,
+    "brain_area_px": 233358,
+    "callosal_angle_deg": "124.4",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.0
+  },
+  {
+    "file": "slice_018.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_018.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1225,
+    "ventricular_area_px": 28598,
+    "brain_area_px": 233529,
+    "callosal_angle_deg": "152.9",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.2
+  },
+  {
+    "file": "slice_019.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_019.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0999,
+    "ventricular_area_px": 20313,
+    "brain_area_px": 203248,
+    "callosal_angle_deg": "159.8",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.3
+  },
+  {
+    "file": "slice_020.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_020.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.081,
+    "ventricular_area_px": 13913,
+    "brain_area_px": 171810,
+    "callosal_angle_deg": "12.3",
+    "callosal_quality": "suspect_measurement",
+    "processing_time_ms": 9.2
+  },
+  {
+    "file": "slice_021.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_021.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0706,
+    "ventricular_area_px": 9580,
+    "brain_area_px": 135741,
+    "callosal_angle_deg": "35.6",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.1
+  },
+  {
+    "file": "slice_022.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_022.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.015,
+    "ventricular_area_px": 1501,
+    "brain_area_px": 100117,
+    "callosal_angle_deg": "14.3",
+    "callosal_quality": "suspect_measurement",
+    "processing_time_ms": 7.9
+  },
+  {
+    "file": "slice_023.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/03_Coronal_T2/slice_023.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0013,
+    "ventricular_area_px": 73,
+    "brain_area_px": 56995,
+    "callosal_angle_deg": "65.3",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.2
+  },
+  {
+    "file": "slice_001.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_001.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0,
+    "ventricular_area_px": 0,
+    "brain_area_px": 28699,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 7.5
+  },
+  {
+    "file": "slice_002.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_002.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0066,
+    "ventricular_area_px": 169,
+    "brain_area_px": 25658,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 9.5
+  },
+  {
+    "file": "slice_003.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_003.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0059,
+    "ventricular_area_px": 186,
+    "brain_area_px": 31325,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 8.0
+  },
+  {
+    "file": "slice_004.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_004.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0018,
+    "ventricular_area_px": 87,
+    "brain_area_px": 47656,
+    "evans_index": 0.0117,
+    "evans_quality": "suspect_under_segmentation",
+    "frontal_width_px": 4,
+    "cranial_width_px": 341,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 7.7
+  },
+  {
+    "file": "slice_005.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_005.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0042,
+    "ventricular_area_px": 308,
+    "brain_area_px": 73346,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 7.3
+  },
+  {
+    "file": "slice_006.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_006.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0007,
+    "ventricular_area_px": 66,
+    "brain_area_px": 99950,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 7.0
+  },
+  {
+    "file": "slice_007.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_007.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0014,
+    "ventricular_area_px": 167,
+    "brain_area_px": 120796,
+    "evans_index": 0.0141,
+    "evans_quality": "suspect_under_segmentation",
+    "frontal_width_px": 6,
+    "cranial_width_px": 427,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 10.0
+  },
+  {
+    "file": "slice_008.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_008.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0063,
+    "ventricular_area_px": 827,
+    "brain_area_px": 131091,
+    "evans_index": 0.3665,
+    "evans_quality": "good",
+    "frontal_width_px": 162,
+    "cranial_width_px": 442,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 8.4
+  },
+  {
+    "file": "slice_009.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_009.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0046,
+    "ventricular_area_px": 712,
+    "brain_area_px": 154804,
+    "evans_index": 0.3524,
+    "evans_quality": "good",
+    "frontal_width_px": 148,
+    "cranial_width_px": 420,
+    "temporal_horn_max_px": 15,
+    "temporal_horn_dilated": "False",
+    "processing_time_ms": 8.2
+  },
+  {
+    "file": "slice_010.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_010.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0076,
+    "ventricular_area_px": 1322,
+    "brain_area_px": 173824,
+    "evans_index": 0.4198,
+    "evans_quality": "good",
+    "frontal_width_px": 178,
+    "cranial_width_px": 424,
+    "temporal_horn_max_px": 30,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 7.8
+  },
+  {
+    "file": "slice_011.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_011.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.012,
+    "ventricular_area_px": 2220,
+    "brain_area_px": 184733,
+    "evans_index": 0.1972,
+    "evans_quality": "good",
+    "frontal_width_px": 84,
+    "cranial_width_px": 426,
+    "temporal_horn_max_px": 5,
+    "temporal_horn_dilated": "False",
+    "processing_time_ms": 7.6
+  },
+  {
+    "file": "slice_012.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_012.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0076,
+    "ventricular_area_px": 1419,
+    "brain_area_px": 185876,
+    "evans_index": 0.1565,
+    "evans_quality": "good",
+    "frontal_width_px": 67,
+    "cranial_width_px": 428,
+    "temporal_horn_max_px": 2,
+    "temporal_horn_dilated": "False",
+    "processing_time_ms": 7.8
+  },
+  {
+    "file": "slice_013.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_013.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0044,
+    "ventricular_area_px": 809,
+    "brain_area_px": 183674,
+    "evans_index": 0.1893,
+    "evans_quality": "good",
+    "frontal_width_px": 81,
+    "cranial_width_px": 428,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 7.7
+  },
+  {
+    "file": "slice_014.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_014.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0,
+    "ventricular_area_px": 0,
+    "brain_area_px": 177956,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 7.3
+  },
+  {
+    "file": "slice_015.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_015.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0,
+    "ventricular_area_px": 0,
+    "brain_area_px": 169965,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 7.0
+  },
+  {
+    "file": "slice_016.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_016.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0,
+    "ventricular_area_px": 0,
+    "brain_area_px": 159243,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 7.4
+  },
+  {
+    "file": "slice_017.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_017.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0,
+    "ventricular_area_px": 0,
+    "brain_area_px": 145492,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 7.0
+  },
+  {
+    "file": "slice_018.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_018.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0,
+    "ventricular_area_px": 0,
+    "brain_area_px": 127762,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 7.7
+  },
+  {
+    "file": "slice_019.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_019.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0,
+    "ventricular_area_px": 0,
+    "brain_area_px": 108508,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 7.5
+  },
+  {
+    "file": "slice_020.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_020.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0,
+    "ventricular_area_px": 0,
+    "brain_area_px": 85265,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 6.7
+  },
+  {
+    "file": "slice_021.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_021.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0,
+    "ventricular_area_px": 0,
+    "brain_area_px": 59309,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 6.7
+  },
+  {
+    "file": "slice_022.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/04_Axial_T2_FFE/slice_022.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.0,
+    "ventricular_area_px": 0,
+    "brain_area_px": 31424,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 6.9
+  },
+  {
+    "file": "slice_001.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_001.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0142,
+    "ventricular_area_px": 1340,
+    "brain_area_px": 94318,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 7.7
+  },
+  {
+    "file": "slice_002.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_002.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0307,
+    "ventricular_area_px": 2943,
+    "brain_area_px": 95753,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 8.3
+  },
+  {
+    "file": "slice_003.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_003.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0558,
+    "ventricular_area_px": 4952,
+    "brain_area_px": 88790,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 7.8
+  },
+  {
+    "file": "slice_004.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_004.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0527,
+    "ventricular_area_px": 6872,
+    "brain_area_px": 130408,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 7.3
+  },
+  {
+    "file": "slice_005.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_005.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0494,
+    "ventricular_area_px": 6969,
+    "brain_area_px": 141104,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 7.5
+  },
+  {
+    "file": "slice_006.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_006.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0465,
+    "ventricular_area_px": 6842,
+    "brain_area_px": 147073,
+    "evans_index": 0.591,
+    "evans_quality": "good",
+    "frontal_width_px": 263,
+    "cranial_width_px": 445,
+    "temporal_horn_max_px": 39,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 7.8
+  },
+  {
+    "file": "slice_007.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_007.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0728,
+    "ventricular_area_px": 11467,
+    "brain_area_px": 157473,
+    "evans_index": 0.6757,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 298,
+    "cranial_width_px": 441,
+    "temporal_horn_max_px": 27,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 7.8
+  },
+  {
+    "file": "slice_008.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_008.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0541,
+    "ventricular_area_px": 9505,
+    "brain_area_px": 175554,
+    "evans_index": 0.6614,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 291,
+    "cranial_width_px": 440,
+    "temporal_horn_max_px": 34,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.7
+  },
+  {
+    "file": "slice_009.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_009.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0513,
+    "ventricular_area_px": 9472,
+    "brain_area_px": 184475,
+    "evans_index": 0.6778,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 345,
+    "cranial_width_px": 509,
+    "temporal_horn_max_px": 27,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 7.8
+  },
+  {
+    "file": "slice_010.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_010.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0173,
+    "ventricular_area_px": 3469,
+    "brain_area_px": 200145,
+    "evans_index": 0.4328,
+    "evans_quality": "good",
+    "frontal_width_px": 203,
+    "cranial_width_px": 469,
+    "temporal_horn_max_px": 49,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.6
+  },
+  {
+    "file": "slice_011.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_011.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0756,
+    "ventricular_area_px": 16742,
+    "brain_area_px": 221556,
+    "evans_index": 0.778,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 368,
+    "cranial_width_px": 473,
+    "temporal_horn_max_px": 68,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.5
+  },
+  {
+    "file": "slice_012.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_012.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.1579,
+    "ventricular_area_px": 37242,
+    "brain_area_px": 235880,
+    "evans_index": 0.7948,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 395,
+    "cranial_width_px": 497,
+    "temporal_horn_max_px": 140,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.5
+  },
+  {
+    "file": "slice_013.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_013.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2472,
+    "ventricular_area_px": 58981,
+    "brain_area_px": 238566,
+    "evans_index": 0.8198,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 405,
+    "cranial_width_px": 494,
+    "temporal_horn_max_px": 139,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.7
+  },
+  {
+    "file": "slice_014.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_014.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2969,
+    "ventricular_area_px": 70164,
+    "brain_area_px": 236299,
+    "evans_index": 0.8049,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 396,
+    "cranial_width_px": 492,
+    "temporal_horn_max_px": 119,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.4
+  },
+  {
+    "file": "slice_015.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_015.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.311,
+    "ventricular_area_px": 72378,
+    "brain_area_px": 232710,
+    "evans_index": 0.8371,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 411,
+    "cranial_width_px": 491,
+    "temporal_horn_max_px": 139,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.1
+  },
+  {
+    "file": "slice_016.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_016.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2984,
+    "ventricular_area_px": 67688,
+    "brain_area_px": 226873,
+    "evans_index": 0.8323,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 407,
+    "cranial_width_px": 489,
+    "temporal_horn_max_px": 141,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.1
+  },
+  {
+    "file": "slice_017.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_017.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2488,
+    "ventricular_area_px": 54749,
+    "brain_area_px": 220087,
+    "evans_index": 0.791,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 386,
+    "cranial_width_px": 488,
+    "temporal_horn_max_px": 138,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 9.3
+  },
+  {
+    "file": "slice_018.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_018.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.1725,
+    "ventricular_area_px": 36066,
+    "brain_area_px": 209026,
+    "evans_index": 0.7241,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 349,
+    "cranial_width_px": 482,
+    "temporal_horn_max_px": 132,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.0
+  },
+  {
+    "file": "slice_019.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_019.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0057,
+    "ventricular_area_px": 1087,
+    "brain_area_px": 191244,
+    "evans_index": 0.6574,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 307,
+    "cranial_width_px": 467,
+    "temporal_horn_max_px": 29,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 7.9
+  },
+  {
+    "file": "slice_020.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_020.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0063,
+    "ventricular_area_px": 1081,
+    "brain_area_px": 172667,
+    "evans_index": 0.3608,
+    "evans_quality": "good",
+    "frontal_width_px": 162,
+    "cranial_width_px": 449,
+    "temporal_horn_max_px": 9,
+    "temporal_horn_dilated": "False",
+    "processing_time_ms": 8.5
+  },
+  {
+    "file": "slice_021.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_021.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0115,
+    "ventricular_area_px": 1793,
+    "brain_area_px": 155359,
+    "evans_index": 0.2616,
+    "evans_quality": "good",
+    "frontal_width_px": 113,
+    "cranial_width_px": 432,
+    "temporal_horn_max_px": 31,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 7.5
+  },
+  {
+    "file": "slice_022.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_022.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0055,
+    "ventricular_area_px": 695,
+    "brain_area_px": 125319,
+    "evans_index": 0.0152,
+    "evans_quality": "suspect_under_segmentation",
+    "frontal_width_px": 6,
+    "cranial_width_px": 395,
+    "temporal_horn_max_px": 54,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.0
+  },
+  {
+    "file": "slice_023.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_023.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0088,
+    "ventricular_area_px": 833,
+    "brain_area_px": 95164,
+    "evans_index": 0.2263,
+    "evans_quality": "good",
+    "frontal_width_px": 81,
+    "cranial_width_px": 358,
+    "temporal_horn_max_px": 11,
+    "temporal_horn_dilated": "False",
+    "processing_time_ms": 7.6
+  },
+  {
+    "file": "slice_024.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/05_Axial_T2/slice_024.jpg",
+    "modality": "T2",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.0047,
+    "ventricular_area_px": 323,
+    "brain_area_px": 68291,
+    "evans_index": null,
+    "evans_quality": "no_ventricle_signal",
+    "frontal_width_px": 0,
+    "cranial_width_px": 0,
+    "temporal_horn_max_px": 0,
+    "temporal_horn_dilated": false,
+    "processing_time_ms": 6.4
+  },
+  {
+    "file": "slice_001.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_001.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1036,
+    "ventricular_area_px": 28608,
+    "brain_area_px": 276226,
+    "callosal_angle_deg": "105.7",
+    "callosal_quality": "good",
+    "processing_time_ms": 7.9
+  },
+  {
+    "file": "slice_002.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_002.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1399,
+    "ventricular_area_px": 38541,
+    "brain_area_px": 275577,
+    "callosal_angle_deg": "112.2",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.8
+  },
+  {
+    "file": "slice_003.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_003.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1904,
+    "ventricular_area_px": 50862,
+    "brain_area_px": 267154,
+    "callosal_angle_deg": "89.0",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.6
+  },
+  {
+    "file": "slice_004.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_004.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1816,
+    "ventricular_area_px": 53710,
+    "brain_area_px": 295685,
+    "callosal_angle_deg": "100.5",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.2
+  },
+  {
+    "file": "slice_005.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_005.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.233,
+    "ventricular_area_px": 60931,
+    "brain_area_px": 261512,
+    "callosal_angle_deg": "94.0",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.4
+  },
+  {
+    "file": "slice_006.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_006.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2211,
+    "ventricular_area_px": 61214,
+    "brain_area_px": 276902,
+    "callosal_angle_deg": "91.6",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.5
+  },
+  {
+    "file": "slice_007.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_007.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2415,
+    "ventricular_area_px": 64152,
+    "brain_area_px": 265638,
+    "callosal_angle_deg": "108.5",
+    "callosal_quality": "good",
+    "processing_time_ms": 11.1
+  },
+  {
+    "file": "slice_008.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_008.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2216,
+    "ventricular_area_px": 62014,
+    "brain_area_px": 279832,
+    "callosal_angle_deg": "114.4",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.7
+  },
+  {
+    "file": "slice_009.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_009.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2361,
+    "ventricular_area_px": 64670,
+    "brain_area_px": 273908,
+    "callosal_angle_deg": "111.5",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.2
+  },
+  {
+    "file": "slice_010.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_010.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2123,
+    "ventricular_area_px": 60433,
+    "brain_area_px": 284672,
+    "callosal_angle_deg": "105.9",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.7
+  },
+  {
+    "file": "slice_011.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_011.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2065,
+    "ventricular_area_px": 61372,
+    "brain_area_px": 297224,
+    "callosal_angle_deg": "103.2",
+    "callosal_quality": "good",
+    "processing_time_ms": 10.0
+  },
+  {
+    "file": "slice_012.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_012.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2072,
+    "ventricular_area_px": 64436,
+    "brain_area_px": 311054,
+    "callosal_angle_deg": "103.8",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.4
+  },
+  {
+    "file": "slice_013.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_013.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.215,
+    "ventricular_area_px": 70074,
+    "brain_area_px": 325939,
+    "callosal_angle_deg": "98.9",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.3
+  },
+  {
+    "file": "slice_014.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_014.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2069,
+    "ventricular_area_px": 68659,
+    "brain_area_px": 331769,
+    "callosal_angle_deg": "99.2",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.4
+  },
+  {
+    "file": "slice_015.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_015.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2152,
+    "ventricular_area_px": 73759,
+    "brain_area_px": 342793,
+    "callosal_angle_deg": "104.8",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.0
+  },
+  {
+    "file": "slice_016.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_016.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2189,
+    "ventricular_area_px": 79302,
+    "brain_area_px": 362307,
+    "callosal_angle_deg": "86.9",
+    "callosal_quality": "good",
+    "processing_time_ms": 11.1
+  },
+  {
+    "file": "slice_017.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_017.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.28,
+    "ventricular_area_px": 100786,
+    "brain_area_px": 359933,
+    "callosal_angle_deg": "75.1",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.7
+  },
+  {
+    "file": "slice_018.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_018.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.279,
+    "ventricular_area_px": 101033,
+    "brain_area_px": 362104,
+    "callosal_angle_deg": "78.2",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.7
+  },
+  {
+    "file": "slice_019.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_019.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2702,
+    "ventricular_area_px": 93943,
+    "brain_area_px": 347740,
+    "callosal_angle_deg": "55.4",
+    "callosal_quality": "good",
+    "processing_time_ms": 8.6
+  },
+  {
+    "file": "slice_020.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_020.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2551,
+    "ventricular_area_px": 87423,
+    "brain_area_px": 342665,
+    "callosal_angle_deg": "50.2",
+    "callosal_quality": "good",
+    "processing_time_ms": 10.9
+  },
+  {
+    "file": "slice_021.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_021.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2503,
+    "ventricular_area_px": 82501,
+    "brain_area_px": 329639,
+    "callosal_angle_deg": "57.0",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.1
+  },
+  {
+    "file": "slice_022.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_022.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2454,
+    "ventricular_area_px": 78842,
+    "brain_area_px": 321216,
+    "callosal_angle_deg": "118.6",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.4
+  },
+  {
+    "file": "slice_023.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/06_Coronal_T2/slice_023.jpg",
+    "modality": "T2",
+    "plane": "coronal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2282,
+    "ventricular_area_px": 70446,
+    "brain_area_px": 308701,
+    "callosal_angle_deg": "139.5",
+    "callosal_quality": "good",
+    "processing_time_ms": 9.5
+  },
+  {
+    "file": "slice_001.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_001.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1649,
+    "ventricular_area_px": 36942,
+    "brain_area_px": 224040,
+    "processing_time_ms": 9.8
+  },
+  {
+    "file": "slice_002.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_002.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1892,
+    "ventricular_area_px": 48287,
+    "brain_area_px": 255211,
+    "processing_time_ms": 8.9
+  },
+  {
+    "file": "slice_003.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_003.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1509,
+    "ventricular_area_px": 44056,
+    "brain_area_px": 291934,
+    "processing_time_ms": 8.5
+  },
+  {
+    "file": "slice_004.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_004.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2033,
+    "ventricular_area_px": 63650,
+    "brain_area_px": 313146,
+    "processing_time_ms": 7.5
+  },
+  {
+    "file": "slice_005.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_005.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1785,
+    "ventricular_area_px": 58403,
+    "brain_area_px": 327258,
+    "processing_time_ms": 7.2
+  },
+  {
+    "file": "slice_006.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_006.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2324,
+    "ventricular_area_px": 78253,
+    "brain_area_px": 336712,
+    "processing_time_ms": 8.5
+  },
+  {
+    "file": "slice_007.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_007.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2478,
+    "ventricular_area_px": 85699,
+    "brain_area_px": 345898,
+    "processing_time_ms": 7.7
+  },
+  {
+    "file": "slice_009.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_009.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2735,
+    "ventricular_area_px": 95108,
+    "brain_area_px": 347759,
+    "processing_time_ms": 7.5
+  },
+  {
+    "file": "slice_010.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_010.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.3383,
+    "ventricular_area_px": 119608,
+    "brain_area_px": 353557,
+    "processing_time_ms": 8.6
+  },
+  {
+    "file": "slice_011.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_011.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.206,
+    "ventricular_area_px": 74721,
+    "brain_area_px": 362770,
+    "processing_time_ms": 7.1
+  },
+  {
+    "file": "slice_012.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_012.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2327,
+    "ventricular_area_px": 79141,
+    "brain_area_px": 340109,
+    "processing_time_ms": 7.0
+  },
+  {
+    "file": "slice_013.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_013.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.212,
+    "ventricular_area_px": 70476,
+    "brain_area_px": 332364,
+    "processing_time_ms": 7.3
+  },
+  {
+    "file": "slice_014.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_014.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2156,
+    "ventricular_area_px": 70672,
+    "brain_area_px": 327798,
+    "processing_time_ms": 6.7
+  },
+  {
+    "file": "slice_015.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_015.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1538,
+    "ventricular_area_px": 46539,
+    "brain_area_px": 302594,
+    "processing_time_ms": 6.8
+  },
+  {
+    "file": "slice_016.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_016.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1846,
+    "ventricular_area_px": 49423,
+    "brain_area_px": 267796,
+    "processing_time_ms": 8.6
+  },
+  {
+    "file": "slice_017.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_017.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1192,
+    "ventricular_area_px": 26258,
+    "brain_area_px": 220255,
+    "processing_time_ms": 7.1
+  },
+  {
+    "file": "slice_018.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_018.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.2031,
+    "ventricular_area_px": 33790,
+    "brain_area_px": 166402,
+    "processing_time_ms": 6.9
+  },
+  {
+    "file": "slice_019.jpg",
+    "path": "/Users/matheusrech/Downloads/nph_images/07_Sagittal_T1/slice_019.jpg",
+    "modality": "T1",
+    "plane": "sagittal",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.1308,
+    "ventricular_area_px": 15767,
+    "brain_area_px": 120580,
+    "processing_time_ms": 6.8
+  },
+  {
+    "file": "normal-pressure-hydrocephalus-13.jpg",
+    "path": "/Users/matheusrech/Downloads/normal-pressure-hydrocephalus-13.jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      857,
+      858
+    ],
+    "ventricular_fraction": 0.2094,
+    "ventricular_area_px": 35467,
+    "brain_area_px": 169398,
+    "evans_index": 0.9643,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 486,
+    "cranial_width_px": 504,
+    "temporal_horn_max_px": 124,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 9.7
+  },
+  {
+    "file": "normal-pressure-hydrocephalus-13 (1).jpg",
+    "path": "/Users/matheusrech/Downloads/normal-pressure-hydrocephalus-13 (1).jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.403,
+    "ventricular_area_px": 103736,
+    "brain_area_px": 257411,
+    "evans_index": 0.9509,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 484,
+    "cranial_width_px": 509,
+    "temporal_horn_max_px": 170,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 10.8
+  },
+  {
+    "file": "normal-pressure-hydrocephalus-13 (2).jpg",
+    "path": "/Users/matheusrech/Downloads/normal-pressure-hydrocephalus-13 (2).jpg",
+    "modality": "T1",
+    "plane": "axial",
+    "image_size": [
+      858,
+      858
+    ],
+    "ventricular_fraction": 0.4013,
+    "ventricular_area_px": 103796,
+    "brain_area_px": 258647,
+    "evans_index": 0.9453,
+    "evans_quality": "suspect_over_segmentation",
+    "frontal_width_px": 484,
+    "cranial_width_px": 512,
+    "temporal_horn_max_px": 170,
+    "temporal_horn_dilated": "True",
+    "processing_time_ms": 8.9
+  }
+]

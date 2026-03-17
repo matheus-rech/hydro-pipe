@@ -1,0 +1,534 @@
+[
+  {
+    "image_size": [
+      442,
+      441
+    ],
+    "evans_index": 0.47,
+    "type": "axial",
+    "case": "case-13",
+    "source": "series05_slice006.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/case-13_series05_slice006_overlay.jpg"
+  },
+  {
+    "image_size": [
+      442,
+      442
+    ],
+    "evans_index": 0.2412,
+    "type": "axial",
+    "case": "case-13",
+    "source": "series04_slice009.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/case-13_series04_slice009_overlay.jpg"
+  },
+  {
+    "image_size": [
+      442,
+      442
+    ],
+    "evans_index": 0.5199,
+    "type": "axial",
+    "case": "case-13",
+    "source": "series02_slice011.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/case-13_series02_slice011_overlay.jpg"
+  },
+  {
+    "image_size": [
+      442,
+      441
+    ],
+    "evans_index": 0.0436,
+    "type": "axial",
+    "case": "case-13",
+    "source": "series01_slice011.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/case-13_series01_slice011_overlay.jpg"
+  },
+  {
+    "image_size": [
+      442,
+      442
+    ],
+    "callosal_angle": 31.700000762939453,
+    "type": "coronal",
+    "case": "case-13",
+    "source": "series06_slice020.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/case-13_series06_slice020_overlay.jpg"
+  },
+  {
+    "image_size": [
+      442,
+      442
+    ],
+    "callosal_angle": 144.39999389648438,
+    "type": "coronal",
+    "case": "case-13",
+    "source": "series03_slice012.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/case-13_series03_slice012_overlay.jpg"
+  },
+  {
+    "image_size": [
+      441,
+      423
+    ],
+    "evans_index": 0.0341,
+    "type": "axial",
+    "case": "case-1",
+    "source": "img_01.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/case-1_img_01_overlay.jpg"
+  },
+  {
+    "image_size": [
+      437,
+      442
+    ],
+    "evans_index": 0.3171,
+    "type": "axial",
+    "case": "case-1",
+    "source": "img_02.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/case-1_img_02_overlay.jpg"
+  },
+  {
+    "image_size": [
+      413,
+      442
+    ],
+    "evans_index": 0.5214,
+    "type": "axial",
+    "case": "case-1",
+    "source": "img_03.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/case-1_img_03_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.2332,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus",
+    "source": "241456_Axial_006.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus_241456_Axial_006_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.3625,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus",
+    "source": "241468_Axial_012.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus_241468_Axial_012_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.0473,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus",
+    "source": "241479_Axial_017.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus_241479_Axial_017_overlay.jpg"
+  },
+  {
+    "image_size": [
+      352,
+      512
+    ],
+    "evans_index": 0.3625,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus-12",
+    "source": "15227192_Axial_032.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-12_15227192_Axial_032_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.232,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus-12",
+    "source": "15227611_Axial_023.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-12_15227611_Axial_023_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.1659,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus-12",
+    "source": "15228072_Axial_024.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-12_15228072_Axial_024_overlay.jpg"
+  },
+  {
+    "image_size": [
+      501,
+      512
+    ],
+    "evans_index": 0.3156,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus-2",
+    "source": "56202169_Axial_002.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-2_56202169_Axial_002_overlay.jpg"
+  },
+  {
+    "image_size": [
+      501,
+      512
+    ],
+    "evans_index": 0.311,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus-2",
+    "source": "56202170_Axial_003.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-2_56202170_Axial_003_overlay.jpg"
+  },
+  {
+    "image_size": [
+      501,
+      512
+    ],
+    "evans_index": 0.2939,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus-2",
+    "source": "56202171_Axial_004.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-2_56202171_Axial_004_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      454
+    ],
+    "evans_index": 0.2215,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus-23",
+    "source": "51945988_Axial_021.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-23_51945988_Axial_021_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.3447,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus-23",
+    "source": "51946076_Sagittal_008.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-23_51946076_Sagittal_008_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "case": "normal-pressure-hydrocephalus-23",
+    "source": "51946164_Axial_011.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-23_51946164_Axial_011_overlay.jpg"
+  },
+  {
+    "image_size": [
+      466,
+      512
+    ],
+    "case": "normal-pressure-hydrocephalus-36",
+    "source": "69604775_Coronal_049.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-36_69604775_Coronal_049_overlay.jpg"
+  },
+  {
+    "image_size": [
+      393,
+      512
+    ],
+    "evans_index": 0.4466,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus-36",
+    "source": "69604824_Axial_017.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-36_69604824_Axial_017_overlay.jpg"
+  },
+  {
+    "image_size": [
+      393,
+      512
+    ],
+    "evans_index": 0.0606,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus-36",
+    "source": "69604873_Axial_066.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-36_69604873_Axial_066_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.2876,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus-8",
+    "source": "5145097_Axial_019.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-8_5145097_Axial_019_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "case": "normal-pressure-hydrocephalus-8",
+    "source": "5145405_Axial_017.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-8_5145405_Axial_017_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.1348,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus-8",
+    "source": "5145493_Coronal_014.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-8_5145493_Coronal_014_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.3043,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus-9",
+    "source": "11035576_Axial_012.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-9_11035576_Axial_012_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.0531,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus-9",
+    "source": "11035626_Axial_020.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-9_11035626_Axial_020_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.0615,
+    "type": "axial",
+    "case": "normal-pressure-hydrocephalus-9",
+    "source": "11035678_Axial_026.jpg",
+    "group": "NPH",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/normal-pressure-hydrocephalus-9_11035678_Axial_026_overlay.jpg"
+  },
+  {
+    "image_size": [
+      424,
+      512
+    ],
+    "evans_index": 0.0894,
+    "type": "axial",
+    "case": "Tr-no_0471",
+    "source": "Tr-no_0471.jpg",
+    "group": "CTRL",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/ctrl_Tr-no_0471_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.2549,
+    "type": "axial",
+    "case": "Tr-no_0483",
+    "source": "Tr-no_0483.jpg",
+    "group": "CTRL",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/ctrl_Tr-no_0483_overlay.jpg"
+  },
+  {
+    "image_size": [
+      428,
+      417
+    ],
+    "evans_index": 0.2544,
+    "type": "axial",
+    "case": "Tr-no_0489",
+    "source": "Tr-no_0489.jpg",
+    "group": "CTRL",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/ctrl_Tr-no_0489_overlay.jpg"
+  },
+  {
+    "image_size": [
+      478,
+      512
+    ],
+    "evans_index": 0.1889,
+    "type": "axial",
+    "case": "Tr-no_0496",
+    "source": "Tr-no_0496.jpg",
+    "group": "CTRL",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/ctrl_Tr-no_0496_overlay.jpg"
+  },
+  {
+    "image_size": [
+      428,
+      417
+    ],
+    "case": "Tr-no_0536",
+    "source": "Tr-no_0536.jpg",
+    "group": "CTRL",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/ctrl_Tr-no_0536_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.2297,
+    "type": "axial",
+    "case": "Tr-no_0572",
+    "source": "Tr-no_0572.jpg",
+    "group": "CTRL",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/ctrl_Tr-no_0572_overlay.jpg"
+  },
+  {
+    "image_size": [
+      424,
+      512
+    ],
+    "evans_index": 0.0891,
+    "type": "axial",
+    "case": "Tr-no_0577",
+    "source": "Tr-no_0577.jpg",
+    "group": "CTRL",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/ctrl_Tr-no_0577_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.314,
+    "type": "axial",
+    "case": "Tr-no_0593",
+    "source": "Tr-no_0593.jpg",
+    "group": "CTRL",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/ctrl_Tr-no_0593_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.314,
+    "type": "axial",
+    "case": "Tr-no_0597",
+    "source": "Tr-no_0597.jpg",
+    "group": "CTRL",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/ctrl_Tr-no_0597_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.311,
+    "type": "axial",
+    "case": "Tr-no_0606",
+    "source": "Tr-no_0606.jpg",
+    "group": "CTRL",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/ctrl_Tr-no_0606_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.2094,
+    "type": "axial",
+    "case": "Tr-no_0614",
+    "source": "Tr-no_0614.jpg",
+    "group": "CTRL",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/ctrl_Tr-no_0614_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.3361,
+    "type": "axial",
+    "case": "Tr-no_0616",
+    "source": "Tr-no_0616.jpg",
+    "group": "CTRL",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/ctrl_Tr-no_0616_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.2801,
+    "type": "axial",
+    "case": "Tr-no_0618",
+    "source": "Tr-no_0618.jpg",
+    "group": "CTRL",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/ctrl_Tr-no_0618_overlay.jpg"
+  },
+  {
+    "image_size": [
+      512,
+      512
+    ],
+    "evans_index": 0.0465,
+    "type": "axial",
+    "case": "Tr-no_0641",
+    "source": "Tr-no_0641.jpg",
+    "group": "CTRL",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/ctrl_Tr-no_0641_overlay.jpg"
+  },
+  {
+    "image_size": [
+      424,
+      512
+    ],
+    "evans_index": 0.1954,
+    "type": "axial",
+    "case": "Tr-no_0645",
+    "source": "Tr-no_0645.jpg",
+    "group": "CTRL",
+    "overlay_path": "/Users/matheusrech/Downloads/hydro_ci_web/results/overlays/ctrl_Tr-no_0645_overlay.jpg"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "n_images": 157,
+  "n_series": 7,
+  "evans_index": {
+    "n": 11,
+    "min": 0.1565,
+    "max": 0.591,
+    "mean": 0.3231,
+    "std": 0.125,
+    "pct_above_0_3": 54.5
+  },
+  "callosal_angle": {
+    "n": 43,
+    "min": 
